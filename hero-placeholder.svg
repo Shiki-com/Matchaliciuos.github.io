@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="hero-img-title hero-img-desc">
+  <title id="hero-img-title">Matchalicious Iced Matcha Drink Placeholder</title>
+  <desc id="hero-img-desc">Illustrated placeholder of a cold iced matcha drink in a clear cup with cream background.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2EAD8"/>
+      <stop offset="100%" stop-color="#E5DAC2"/>
+    </linearGradient>
+    <linearGradient id="matchaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7BA358"/>
+      <stop offset="100%" stop-color="#55753B"/>
+    </linearGradient>
+    <linearGradient id="milkGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EFE7D6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background card -->
+  <rect width="600" height="450" rx="24" fill="url(#bgGrad)"/>
+
+  <!-- Decorative subtle leaf/circle accents -->
+  <circle cx="110" cy="100" r="46" fill="#6B8E4E" opacity="0.12"/>
+  <circle cx="495" cy="340" r="64" fill="#A9743F" opacity="0.12"/>
+
+  <!-- Straw -->
+  <path d="M332 62 L308 165" stroke="#A9743F" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Cup shadow -->
+  <ellipse cx="300" cy="368" rx="82" ry="14" fill="#3B2F26" opacity="0.12"/>
+
+  <!-- Clear cup body -->
+  <path d="M225 145 L245 352 Q247 365 262 365 L338 365 Q353 365 355 352 L375 145 Z" fill="#FFFFFF" fill-opacity="0.72" stroke="#3B2F26" stroke-opacity="0.2" stroke-width="3"/>
+
+  <!-- Milk base layer -->
+  <path d="M240 278 L247 349 Q249 359 262 359 L338 359 Q351 359 353 349 L360 278 Q325 288 300 278 Q270 268 240 278 Z" fill="url(#milkGrad)"/>
+
+  <!-- Matcha layer -->
+  <path d="M231 178 L240 278 Q270 268 300 278 Q325 288 360 278 L369 178 Z" fill="url(#matchaGrad)"/>
+
+  <!-- Foam top -->
+  <ellipse cx="300" cy="178" rx="69" ry="12" fill="#8FB56B"/>
+
+  <!-- Ice cubes -->
+  <rect x="256" y="192" width="30" height="28" rx="6" transform="rotate(-12 271 206)" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="306" y="198" width="32" height="28" rx="6" transform="rotate(14 322 212)" fill="#FFFFFF" fill-opacity="0.4"/>
+  <rect x="280" y="226" width="28" height="26" rx="6" transform="rotate(6 294 239)" fill="#FFFFFF" fill-opacity="0.35"/>
+
+  <!-- Cup rim -->
+  <ellipse cx="300" cy="145" rx="76" ry="11" fill="none" stroke="#3B2F26" stroke-opacity="0.28" stroke-width="3"/>
+
+  <!-- Placeholder label -->
+  <rect x="170" y="390" width="260" height="36" rx="18" fill="#FAF6EC" stroke="#A9743F" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="300" y="413" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#3B2F26">
+    Matcha Drink Photo Placeholder
+  </text>
+</svg>
